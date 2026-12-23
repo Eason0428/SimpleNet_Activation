@@ -1,0 +1,7 @@
+﻿ID,Activation,Setting
+A0,Leaky ReLU (Baseline),negative slope = 0.2
+A1,ReLU,Default
+A2,PReLU,"One learnable slope, init = 0.2"
+A3,ELU,alpha = 1.0
+A4,GELU,approximate = none
+A5,SiLU,Default
